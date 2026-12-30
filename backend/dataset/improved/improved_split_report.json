@@ -1,0 +1,31 @@
+{
+    "total_records": 11827,
+    "total_task_groups": 1442,
+    "train_records": 9535,
+    "test_records": 2292,
+    "train_task_groups": 1154,
+    "test_task_groups": 288,
+    "test_ratio": 0.1938,
+    "overlapping_task_groups": 0,
+    "train_labels": {
+        "Human_written": 4598,
+        "Ai_generated": 4937
+    },
+    "test_labels": {
+        "Human_written": 1086,
+        "Ai_generated": 1206
+    },
+    "train_sources": {
+        "Rosetta Code | Human_written": 908,
+        "Rosetta Code | Ai_generated": 2724,
+        "CodeNet | Human_written": 3690,
+        "CodeNet | Ai_generated": 2213
+    },
+    "test_sources": {
+        "Rosetta Code | Human_written": 231,
+        "Rosetta Code | Ai_generated": 693,
+        "CodeNet | Human_written": 855,
+        "CodeNet | Ai_generated": 513
+    },
+    "random_state": 42
+}

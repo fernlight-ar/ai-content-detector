@@ -1,0 +1,44 @@
+{
+    "model": "Improved Python Logistic Regression",
+    "training_samples": 6242,
+    "testing_samples": 1488,
+    "vocabulary_size": 8000,
+    "epochs": 5,
+    "overall_metrics": {
+        "samples": 1488,
+        "accuracy": 0.9073,
+        "precision": 0.9268,
+        "recall": 0.8844,
+        "f1_score": 0.9051,
+        "true_positive": 658,
+        "true_negative": 692,
+        "false_positive": 52,
+        "false_negative": 86
+    },
+    "source_wise_metrics": {
+        "Rosetta Code": {
+            "samples": 462,
+            "accuracy": 0.9069,
+            "precision": 0.9273,
+            "recall": 0.8831,
+            "f1_score": 0.9047,
+            "true_positive": 204,
+            "true_negative": 215,
+            "false_positive": 16,
+            "false_negative": 27
+        },
+        "CodeNet": {
+            "samples": 1026,
+            "accuracy": 0.9074,
+            "precision": 0.9265,
+            "recall": 0.885,
+            "f1_score": 0.9053,
+            "true_positive": 454,
+            "true_negative": 477,
+            "false_positive": 36,
+            "false_negative": 59
+        }
+    },
+    "overlapping_tasks": 0,
+    "input_features": "Source code only"
+}
